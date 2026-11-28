@@ -589,6 +589,7 @@ These directories represent the most recent problem-solving sessions, organized 
 | `SmallestSubsequenceOfDistinctCharacters.java` | 1081. Smallest Subsequence of Distinct Characters (Medium) |
 | `StoneRemovalGame.java` | 3360. Stone Removal Game (Easy) |
 | `SumOfSquaresSpecial.java` | 2778. Sum of Squares of Special Elements (Easy) |
+| `ThreeSum.java` | 15. 3Sum (Medium) |
 | `TwoSumIIInputArrayIsSorted.java` | 167. Two Sum II - Input Array Is Sorted (Medium) |
 | `ValidParentheses.java` | 20. Valid Parentheses (Easy) |
 | `WeightedWordMapping.java` | Weighted word mapping |
