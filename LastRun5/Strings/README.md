@@ -6,6 +6,7 @@
 | `EvaluateBracketPairsOfString.java` | 1807. Evaluate the Bracket Pairs of a String (Medium) |
 | `FindSubtreeSizesAfterChanges.java` | 3331. Find Subtree Sizes After Changes (Medium) |
 | `FindTargetIndicesAfterSortingArray.java` | 2089. Find Target Indices After Sorting Array (Easy) |
+| `LongestArithmeticSequenceAfterChangingAtMostOneElement.java` | 3872. Longest Arithmetic Sequence After Changing At Most One Element (Medium) |
 | `LongestNonDecreasingSubarrayAfterReplacingAtMostOneElement.java` | 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element (Medium) |
 | `MaxDepthAfterSplit.java` | 1111. Maximum Nesting Depth of Two Valid Parentheses Strings (Medium) |
 | `MaximumActiveSectionsAfterTrade.java` | Maximum Active Sections After Trade |
