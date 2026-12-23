@@ -36,6 +36,7 @@
 | `StoneRemovalGame.java` | 3360. Stone Removal Game (Easy) |
 | `SumOfSquaresSpecial.java` | 2778. Sum of Squares of Special Elements (Easy) |
 | `ThreeSum.java` | 15. 3Sum (Medium) |
+| `TotalAppealOfAString.java` | 2262. Total Appeal of A String (Hard) |
 | `TwoSumIIInputArrayIsSorted.java` | 167. Two Sum II - Input Array Is Sorted (Medium) |
 | `ValidParentheses.java` | 20. Valid Parentheses (Easy) |
 | `WeightedWordMapping.java` | Weighted Word Mapping |
