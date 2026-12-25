@@ -3,6 +3,7 @@
 | File | Problem |
 |------|---------|
 | `BulbSwitcher.java` | 319. Bulb Switcher (Medium) |
+| `BulbSwitcherII.java` | 672. Bulb Switcher II (Medium) |
 | `CalculateDigitSumOfAString.java` | 2243. Calculate Digit Sum of a String (Easy) |
 | `EvaluateBracketPairsOfString.java` | 1807. Evaluate the Bracket Pairs of a String (Medium) |
 | `FindSubtreeSizesAfterChanges.java` | 3331. Find Subtree Sizes After Changes (Medium) |

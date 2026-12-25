@@ -2,7 +2,7 @@
 
 A comprehensive collection of Data Structures & Algorithms implemented in Java — covering core concepts, LeetCode problems, HackerRank challenges, and interview prep organized by topic.
 
-**365 Java files · 310 problems · 45 topic directories**
+**366 Java files · 311 problems · 45 topic directories**
 
 ---
 
@@ -561,6 +561,7 @@ These directories represent the most recent problem-solving sessions, organized 
 | File | Problem |
 |------|---------|
 | `BulbSwitcher.java` | 319. Bulb Switcher (Medium) |
+| `BulbSwitcherII.java` | 672. Bulb Switcher II (Medium) |
 | `CalculateDigitSumOfAString.java` | 2243. Calculate Digit Sum of a String (Easy) |
 | `EvaluateBracketPairsOfString.java` | 1807. Evaluate the Bracket Pairs of a String (Medium) |
 | `FindSubtreeSizesAfterChanges.java` | 3331. Find Subtree Sizes After Changes (Medium) |
