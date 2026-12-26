@@ -2,7 +2,7 @@
 
 A comprehensive collection of Data Structures & Algorithms implemented in Java — covering core concepts, LeetCode problems, HackerRank challenges, and interview prep organized by topic.
 
-**366 Java files · 311 problems · 45 topic directories**
+**367 Java files · 312 problems · 45 topic directories**
 
 ---
 
@@ -596,6 +596,7 @@ These directories represent the most recent problem-solving sessions, organized 
 | `StoneRemovalGame.java` | 3360. Stone Removal Game (Easy) |
 | `SumOfSquaresSpecial.java` | 2778. Sum of Squares of Special Elements (Easy) |
 | `ThreeSum.java` | 15. 3Sum (Medium) |
+| `ToggleLightBulbs.java` | 3842. Toggle Light Bulbs (Easy) |
 | `TotalAppealOfAString.java` | 2262. Total Appeal of A String (Hard) |
 | `TwoSumIIInputArrayIsSorted.java` | 167. Two Sum II - Input Array Is Sorted (Medium) |
 | `ValidParentheses.java` | 20. Valid Parentheses (Easy) |
