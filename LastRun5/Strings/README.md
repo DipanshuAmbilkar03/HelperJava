@@ -20,6 +20,7 @@
 | `MinInsertionsToBalance.java` | 1541. Minimum Insertions to Balance a Parentheses String (Medium) |
 | `MinimumAverageDifference.java` | 2256. Minimum Average Difference (Easy) |
 | `MinimumCostToDivideArrayIntoSubarrays.java` | 3500. Minimum Cost to Divide Array Into Subarrays (Hard) |
+| `MinimumLightsToIlluminateARoad.java` | 3964. Minimum Lights to Illuminate a Road (Medium) |
 | `MinimumPositiveSumSubarray.java` | 3364. Minimum Positive Sum Subarray (Easy) |
 | `MinOperationsAlternatingString.java` | 1758. Minimum Changes To Make Alternating Binary String (Easy) |
 | `MinOperationsToSortAPermutation.java` | 3942. Minimum Operations to Sort a Permutation (Medium) |
