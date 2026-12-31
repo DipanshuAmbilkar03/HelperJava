@@ -6,6 +6,7 @@
 | `BulbSwitcherII.java` | 672. Bulb Switcher II (Medium) |
 | `CalculateDigitSumOfAString.java` | 2243. Calculate Digit Sum of a String (Easy) |
 | `EvaluateBracketPairsOfString.java` | 1807. Evaluate the Bracket Pairs of a String (Medium) |
+| `FindCenterOfStarGraph.java` | 1791. Find Center of Star Graph (Easy) |
 | `FindSubtreeSizesAfterChanges.java` | 3331. Find Subtree Sizes After Changes (Medium) |
 | `FindTargetIndicesAfterSortingArray.java` | 2089. Find Target Indices After Sorting Array (Easy) |
 | `KthDistinctStringInAnArray.java` | 2053. Kth Distinct String in an Array (Easy) |
