@@ -2,7 +2,7 @@
 
 A comprehensive collection of Data Structures & Algorithms implemented in Java — covering core concepts, LeetCode problems, HackerRank challenges, and interview prep organized by topic.
 
-**370 Java files · 315 problems · 45 topic directories**
+**371 Java files · 316 problems · 45 topic directories**
 
 ---
 
@@ -594,6 +594,7 @@ These directories represent the most recent problem-solving sessions, organized 
 | `ReverseParentheses.java` | 1190. Reverse Substrings Between Each Pair of Parentheses (Medium) |
 | `RemoveInvalidParentheses.java` | 301. Remove Invalid Parentheses (Hard) |
 | `ScoreOfParentheses.java` | 856. Score of Parentheses (Medium) |
+| `SecondLargestDigitInAString.java` | 1796. Second Largest Digit in a String (Easy) |
 | `SmallestPalindrome.java` | 2697. Lexicographically Smallest Palindrome (Easy) |
 | `SmallestSubsequenceOfDistinctCharacters.java` | 1081. Smallest Subsequence of Distinct Characters (Medium) |
 | `StoneRemovalGame.java` | 3360. Stone Removal Game (Easy) |
